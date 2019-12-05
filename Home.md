@@ -84,6 +84,13 @@ The topology file summarizes the information of the system and also gauges the g
 
 ![Topology ](MDTutorials/guz images/top.png)
 
+
+## .sh file:
+
+This file is the script that runs everything and send the program to the chosen CPU/GPU to be run on. It is very intuitive, but you have to be careful to input the right commands.
+
+![script file](MDTutorials/guz images/SH.png)
+
 # Code 
 
 
