@@ -1,6 +1,6 @@
 NOTE:  The star “*” stands for the name of any file.
 
-
+NOTE: All visualizations and pictures have been taken with UCSF Chimera.
 
 
 # GROMACS basics
@@ -43,9 +43,46 @@ These commands of these steps should be incorporated in a “sh” file ( which 
 ### The specifics of how to load gromacs and signify what GPU/CPU you want the script to run on are different depending on the cluster.
 
 
+# Different types of files
+
+## pdb file:
+
+The protein data bank (pdb) file includes information about the initial system you are trying to simulate. It includes information such as the type of atoms/molecules and their positioning.
+
+Here is a picture of how the file looks in a text editor:
+
+
+![PDB](MDTutorials/guz images/pdb.png)
 
 
 
+
+## mdp file:
+
+The mdp file basically tells gromacs what the "laws" of the system are and how the system works. It contains information such as the type of simulation that is runnning ( energy minimization vs mdrun), the speed of the particles, the force field of the system, the pressure enacted on the system, etc. It is the most technical file and modification should only be made with complete knowledge of the outcomes.
+
+
+![MDP](MDTutorials/guz images/mdp.png)
+
+
+## index file:
+
+The index file is an accompaniying file to the pdb file and contains information about the type of atoms/molecules and their numbers in the system.
+
+![Index](MDTutorials/guz images/index.png)
+
+## ITP files:
+
+
+The itp files contain information about the properties of the molecules/atoms in the system. For example, if you have a protein molecule in the system, it must have an accompanying itp file to be able to be simulated properly.
+
+
+
+## Topology (TOP) file:
+
+The topology file summarizes the information of the system and also gauges the gap between the pdb file and the itp files. They are very important files and you have to make sure that the information in them corresponds to the system described in the pdb file.
+
+![Topology ](MDTutorials/guz images/top.png)
 
 # Code 
 
