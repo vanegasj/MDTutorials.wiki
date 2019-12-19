@@ -1,6 +1,9 @@
+
 NOTE:  The star “*” stands for the name of any file.
 
 NOTE: All visualizations and pictures have been taken with UCSF Chimera.
+
+![Normal Bilayer](vanegasj/MDTutorials/guz_images/bilayer.png)
 
 
 # GROMACS basics
