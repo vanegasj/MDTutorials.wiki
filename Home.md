@@ -62,14 +62,14 @@ Here is a picture of how the file looks in a text editor:
 The mdp file basically tells gromacs what the "laws" of the system are and how the system works. It contains information such as the type of simulation that is runnning ( energy minimization vs mdrun), the speed of the particles, the force field of the system, the pressure enacted on the system, etc. It is the most technical file and modification should only be made with complete knowledge of the outcomes.
 
 
-![MDP](MDTutorials/guz images/mdp.png)
+![MDP](MDTutorials/guz_images/mdp.png)
 
 
 ## index file:
 
 The index file is an accompaniying file to the pdb file and contains information about the type of atoms/molecules and their numbers in the system.
 
-![Index](MDTutorials/guz images/index.png)
+![Index](MDTutorials/guz_images/index.png)
 
 ## ITP files:
 
@@ -82,14 +82,14 @@ The itp files contain information about the properties of the molecules/atoms in
 
 The topology file summarizes the information of the system and also gauges the gap between the pdb file and the itp files. They are very important files and you have to make sure that the information in them corresponds to the system described in the pdb file.
 
-![Topology ](MDTutorials/guz images/top.png)
+![Topology ](MDTutorials/guz_images/top.png)
 
 
 ## .sh file:
 
 This file is the script that runs everything and send the program to the chosen CPU/GPU to be run on. It is very intuitive, but you have to be careful to input the right commands.
 
-![script file](MDTutorials/guz images/SH.png)
+![script file](MDTutorials/guz_images/SH.png)
 
 # Code 
 
